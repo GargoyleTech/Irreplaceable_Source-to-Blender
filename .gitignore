@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Blender
+*.blend[0-9]
+*.blend@
+
+# Importer / exporter outputs
+bsplog.txt
+lm/
+
+# OS & editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local test fixtures, scratch output, and generated assets (keep test scripts)
+/.local/*
+!/.local/tests/
+/.local/tests/*
+!/.local/tests/*.py
